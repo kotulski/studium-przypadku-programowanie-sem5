@@ -1,0 +1,3 @@
+Dodaje przykładowe
+linie tekstu
+do tego pliku.
